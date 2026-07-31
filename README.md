@@ -338,10 +338,3 @@ El proyecto permite:
 
 ---
 
-# 👨‍💻 Autor
-
-**Nombre:** *Tu Nombre*
-
-Proyecto desarrollado como parte del trabajo de integración y análisis de información climática para la región sur del Ecuador.
-
----
