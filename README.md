@@ -345,7 +345,3 @@ El proyecto permite:
 Proyecto desarrollado como parte del trabajo de integración y análisis de información climática para la región sur del Ecuador.
 
 ---
-
-# 📄 Licencia
-
-Este proyecto se distribuye bajo la licencia **MIT**.
